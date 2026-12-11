@@ -15,7 +15,6 @@ Python · JavaScript · HTML · CSS · REST APIs · Biopython
 
 ## Find me online
 
-- [Portfolio](https://def-manish.github.io/)
 - [LinkedIn](https://linkedin.com/in/def-manish)
 - [ORCID](https://orcid.org/0009-0009-5591-2836)
 
