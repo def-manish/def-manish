@@ -1,26 +1,30 @@
-# Hi, I'm Manish Kumar
+# `manish@github:~$ whoami`
 
-### Backend Developer | Data Analytics | Data Science Student
+```console
+Manish Kumar
+Backend Developer | Data Analytics | Data Science Student
 
-I'm a Data Science student interested in backend development and analytics. I build practical web applications and explore data through Python projects.
+I build practical web applications and explore data through Python projects.
+```
 
-## Featured projects
+## `$ ls ~/projects`
 
 - [Flag Application](https://github.com/def-manish/Flag-Application) — a country browser built with HTML, CSS, and JavaScript that fetches data from the REST Countries API.
 - [Bioinformatics](https://github.com/def-manish/Bioinformatics) — an introductory notebook for bioinformatics workflows with Biopython.
 
-## Tech I use
+## `$ cat ~/stack.txt`
 
-Python · JavaScript · HTML · CSS · REST APIs · Biopython
+`Python` · `JavaScript` · `HTML` · `CSS` · `REST APIs` · `Biopython`
 
-## Find me online
+## `$ cat ~/links.txt`
 
 - [Portfolio](https://def-manish.github.io/)
 - [LinkedIn](https://linkedin.com/in/def-manish)
 - [ORCID](https://orcid.org/0009-0009-5591-2836)
 
-## GitHub stats
+## `$ gh stats`
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=def-manish&show_icons=true&theme=transparent)
+The contribution graph and repository language breakdown are available directly on GitHub:
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=def-manish&layout=compact&theme=transparent)
+- [Contribution activity](https://github.com/def-manish?tab=overview)
+- [Repositories and languages](https://github.com/def-manish?tab=repositories)
